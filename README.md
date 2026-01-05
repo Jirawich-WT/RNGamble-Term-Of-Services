@@ -9,112 +9,108 @@ Last updated: [6 January 2026]
 
 1. Acceptance of Terms
 
-By downloading, installing, accessing, or using RNGamble (“the Game”), you agree to be bound by these Terms of Service (“Terms”).
-If you do not agree to these Terms, you must discontinue use of the Game immediately.
+By accessing or using RNGamble (“the Game”), you agree to be bound by these Terms of Service (“Terms”).
+If you do not agree to these Terms, please do not use the Game.
 
-2. Description of the Game
+2. Eligibility
 
-RNGamble is a mobile idle / AFK game designed for entertainment purposes only.
-The Game allows players to obtain and collect digital cards containing artwork through randomized systems that operate automatically with minimal or no player interaction.
+You must be at least 13 years old to use RNGamble.
+If you are under the age required by your local laws, you may only use the Game with permission from a parent or legal guardian.
 
-The Game does not require skill, competition, or continuous active play.
+3. Nature of the Game
 
-3. Randomized Systems & Drop Rates
+RNGamble is an idle (AFK) mobile game designed to operate with minimal user interaction.
+Gameplay primarily consists of automated systems such as randomized card opening, collection, and progression mechanics.
 
-The Game includes randomized mechanics (“RNG”), including but not limited to card drops and rewards.
+The Game is intended for entertainment purposes only and does not involve real-world gambling or monetary rewards.
 
-All outcomes are determined by automated systems.
+4. Accounts & Authentication
 
-Drop rates and probabilities may be displayed in-game and may be adjusted at any time.
+RNGamble may use Unity Player Accounts or other authentication services to:
 
-No specific result, rarity, or reward is guaranteed.
+Identify players
 
-By using the Game, you acknowledge and accept the nature of randomized outcomes.
+Save game progress
 
-4. No Gambling / No Real-World Value
+Enable cloud-based or cross-device features
 
-RNGamble is not a gambling product.
+You are responsible for maintaining the security of your account and any activity that occurs under it.
 
-The Game does not offer real-money gambling.
+5. Virtual Items & In-Game Currency
 
-Virtual items, currency, or rewards have no real-world monetary value.
+The Game may include virtual items such as cards, collectibles, upgrades, or in-game currency.
 
-Virtual items cannot be exchanged, transferred, or redeemed for real money, goods, or services outside the Game.
+Virtual items have no real-world monetary value
 
-All randomized content is provided solely for entertainment purposes.
+They cannot be exchanged for real money or real-world goods
 
-5. In-App Purchases (IAP)
+All virtual items remain the property of the developer
 
-The Game may offer optional in-app purchases using real money.
+Progress, items, or currency may be modified, reset, or removed as part of updates, balancing, or technical reasons.
 
-All purchases provide digital content only.
+6. In-App Purchases & Advertisements
 
-Purchases do not guarantee specific randomized outcomes.
+RNGamble may offer optional in-app purchases (IAP) and display advertisements.
 
-Virtual items obtained through purchases have no real-world value.
+Purchases are voluntary and not required to play
 
-All payments and refunds are handled according to the policies of the platform provider (Google Play / Apple App Store).
+All payments are handled by the platform provider (e.g., Google Play)
 
-6. Advertisements
+Refunds are subject to the policies of the respective app store
 
-The Game may display advertisements, including third-party ads and rewarded advertisements.
+The developer is not responsible for purchases made without your consent.
 
-Advertisements are part of the Game experience.
+7. Artistic Content, Satire & Intellectual Property
 
-The developer is not responsible for the content of third-party advertisements.
+Some in-game artwork, cards, or visual content may include satirical, symbolic, or socially reflective themes inspired by real-world events, cultural phenomena, or popular media.
 
-Interactions with advertisements are subject to the advertiser’s own terms and policies.
+All content in RNGamble is intended to be original and transformative in nature.
 
-7. AFK / Idle Gameplay
+The Game is not affiliated with, endorsed by, or connected to any third-party games, brands, or intellectual properties.
 
-RNGamble is intentionally designed to function in an idle or AFK manner.
+Any resemblance to existing works is coincidental or used solely for artistic expression, parody, or commentary, and not intended to infringe upon any copyrights or trademarks.
 
-You acknowledge that:
-
-Game systems may continue operating automatically.
-
-Progress may occur without direct player interaction.
-
-The Game does not require constant attention or manual input.
-
-8. Intellectual Property
-
-All content in the Game, including but not limited to artwork, cards, visuals, text, audio, and code, is the intellectual property of the developer or its licensors.
-
-You may not copy, modify, distribute, sell, or exploit any part of the Game without prior written permission.
-
-9. User Conduct
+8. User Conduct
 
 You agree not to:
 
-Exploit bugs, cheats, or unauthorized software.
+Exploit bugs or unintended mechanics
 
-Reverse engineer or attempt to access the Game’s source code.
+Use cheats, bots, or unauthorized third-party tools
 
-Use the Game in violation of applicable laws or regulations.
+Attempt to disrupt or damage the Game or its services
 
-The developer reserves the right to restrict or terminate access for violations.
+Violation of these rules may result in suspension or termination of access.
 
-10. Age Requirement
+9. Updates & Changes
 
-The Game is intended for users aged 13 years or older.
-If you are under the required age, you must have permission from a parent or legal guardian.
+The Game and these Terms may be updated or modified at any time.
 
-11. Disclaimer of Warranties
+Continued use of RNGamble after changes are made constitutes acceptance of the updated Terms.
 
-The Game is provided “as is” and “as available.”
-The developer makes no warranties regarding uninterrupted access, error-free operation, or specific outcomes.
+10. Disclaimer of Warranties
 
-12. Limitation of Liability
+RNGamble is provided “as is” and “as available” without warranties of any kind.
 
-To the maximum extent permitted by law, the developer shall not be liable for any indirect, incidental, or consequential damages arising from the use or inability to use the Game.
+The developer does not guarantee uninterrupted access, error-free operation, or permanent availability of any features.
 
-13. Changes to These Terms
+11. Limitation of Liability
 
-The developer reserves the right to modify these Terms at any time.
-Continued use of the Game after changes are made constitutes acceptance of the updated Terms.
+To the maximum extent permitted by law, the developer shall not be liable for:
 
-14. Contact Information
+Data loss
+
+Progress loss
+
+Indirect or consequential damages
+
+Any issues arising from use or inability to use the Game
+
+12. Termination
+
+The developer reserves the right to suspend or terminate access to the Game at any time for violations of these Terms or for operational reasons.
+
+13. Contact Information
 
 If you have questions regarding these Terms, please contact:
 [dino.james2007@gmail.com] - (Temporary contact email may not respond)
